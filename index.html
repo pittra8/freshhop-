@@ -119,23 +119,23 @@
   <section>
     <div class="faq-item">
       <div class="faq-q">How does FreshHop work? <span>+</span></div>
-      <div class="faq-a">You place a pickup order on the store's own website and pay the store. When it's ready, you text us the details. We collect a flat $9.99 delivery fee through a secure payment link, pick up your order right away, and deliver it to you.</div>
+      <div class="faq-a">You place a pickup order on any business's own website and pay them. When it's ready, you text us the details. We collect a flat $9.99 delivery fee through a secure payment link, pick up your order right away, and deliver it to you.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">How do I pay? <span>+</span></div>
-      <div class="faq-a">Two separate payments: you pay the store directly for your items (on their website), and you pay FreshHop's $9.99 delivery fee through our secure Stripe payment link before we pick up.</div>
+      <div class="faq-a">Two separate payments: you pay the business directly for your items (on their website), and you pay FreshHop's $9.99 delivery fee through our secure Stripe payment link before we pick up.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">Which businesses do you deliver from? <span>+</span></div>
-      <div class="faq-a">Any store that offers online pickup ordering — grocery stores, big-box retailers, restaurants with pickup, and more. If you can place a pickup order, we can deliver it.</div>
+      <div class="faq-a">Any business that offers online pickup ordering — grocery stores, big-box retailers, restaurants with takeout, department stores, and more. If you can place a pickup order, we can deliver it.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">How fast is delivery? <span>+</span></div>
-      <div class="faq-a">We're on demand: as soon as your order is ready for pickup and your delivery fee is paid, we head to the store right away — no scheduled windows. Delivery time depends on the drive, and we'll text you an ETA.</div>
+      <div class="faq-a">We're on demand: as soon as your order is ready for pickup and your delivery fee is paid, we head to the business right away — no scheduled windows. Delivery time depends on the drive, and we'll text you an ETA.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">Do I need to schedule ahead? <span>+</span></div>
-      <div class="faq-a">No. There are no bookings or pickup windows with FreshHop. Place your store order whenever you like, and text us the moment it's ready — Mon–Sat, 9am–9pm. We're closed Sundays.</div>
+      <div class="faq-a">No. There are no bookings or pickup windows with FreshHop. Place your order with the business whenever you like, and text us the moment it's ready — Mon–Sat, 9am–9pm. We're closed Sundays.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">Which areas do you serve? <span>+</span></div>
@@ -149,7 +149,7 @@
 
   <section class="cta-box" id="request">
     <h2>Ready when you are.</h2>
-    <p>Order ready at the store? Text us the store name, pickup code, and delivery address — we'll take it from there, right now.</p>
+    <p>Order ready at the business? Text us the business name, pickup code, and delivery address — we'll take it from there, right now.</p>
     <a class="btn sms" id="cta-sms-bottom" href="#">Request a delivery now</a>
     <a class="phone-big" id="phone-display" href="#">360-606-4356</a>
   </section>
@@ -163,7 +163,7 @@
   // REPLACE WITH YOUR REAL BUSINESS NUMBER
   const BUSINESS_PHONE = '360-606-4356';
   const digits = BUSINESS_PHONE.replace(/\D/g, '');
-  const smsBody = encodeURIComponent("Hi FreshHop! My pickup order is ready — please deliver it now. Store: , Pickup code: , Delivery address: ");
+  const smsBody = encodeURIComponent("Hi FreshHop! My pickup order is ready — please deliver it now. Business: , Pickup code: , Delivery address: ");
   const smsLink = `sms:+1${digits}?&body=${smsBody}`;
   document.getElementById('cta-sms-hero').href = smsLink;
   document.getElementById('cta-sms-bottom').href = smsLink;
