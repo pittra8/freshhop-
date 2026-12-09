@@ -86,7 +86,7 @@
     </div>
     <div class="order-body open" id="new-order-body">
       <div class="form-grid">
-        <label>Customer name<input id="f-name" type="text" placeholder="Jane Doe"></label>
+        <label>Last name<input id="f-name" type="text" placeholder="Smith"></label>
         <label>Customer phone<input id="f-phone" type="tel" placeholder="(555) 123-4567"></label>
         <label>Store<input id="f-store" type="text" placeholder="Fred Meyer"></label>
         <label>Pickup code<input id="f-code" type="text" placeholder="Store order #"></label>
@@ -232,7 +232,7 @@
       mode: document.getElementById('f-mode').value,
       final_total: isNaN(feeVal) ? 9.99 : feeVal
     };
-    if(!payload.customer_name){ showMsg(statusEl, 'Enter the customer name.', false); return; }
+    if(!payload.customer_name){ showMsg(statusEl, 'Enter the last name.', false); return; }
     btn.disabled = true;
     showMsg(statusEl, 'Creating order…', true);
     try {
