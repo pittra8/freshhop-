@@ -26,11 +26,11 @@
   header.nav{position:sticky;top:0;background:rgba(247,245,239,.96);border-bottom:1px solid var(--line);z-index:10;}
   .nav-inner{max-width:720px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;}
   .wordmark{font-family:'Fraunces',serif;font-weight:600;font-size:24px;color:var(--leaf-dark);text-decoration:none;display:inline-flex;align-items:center;gap:10px;} .wordmark .logo{width:42px;height:42px;border-radius:50%;object-fit:cover;}.
-  .nav-links{display:flex;gap:18px;align-items:center;}
+  @keyframes freshhop-bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}} .wordmark{animation:freshhop-bounce 1.6s ease-in-out infinite;} @media (prefers-reduced-motion:reduce){.wordmark{animation:none;}} .nav-links{display:flex;gap:18px;align-items:center;}
   .nav-links a{font-size:14px;color:var(--muted);text-decoration:none;}
   .btn{display:inline-block;padding:12px 22px;border-radius:var(--radius);font-family:inherit;font-size:15px;font-weight:600;cursor:pointer;text-decoration:none;border:1px solid var(--leaf);}
   .btn.primary{background:var(--leaf);color:#fff;}
-  .btn.sms{background:var(--citrus);border-color:var(--citrus);color:#fff;}
+  .btn.email{background:var(--citrus);border-color:var(--citrus);color:#fff;}
   .btn.small{padding:9px 16px;font-size:14px;}
   .hero{padding:56px 0 40px;text-align:center;}
   .hero h1{font-family:'Fraunces',serif;font-weight:600;font-size:40px;line-height:1.15;color:var(--leaf-dark);margin:0 0 16px;}
@@ -55,7 +55,7 @@
   .cta-box{text-align:center;padding:40px 0 56px;}
   .cta-box h2{font-family:'Fraunces',serif;font-size:28px;color:var(--leaf-dark);margin:0 0 12px;}
   .cta-box p{color:var(--muted);margin:0 0 24px;}
-  .phone-big{font-family:'Fraunces',serif;font-size:26px;color:var(--leaf-dark);text-decoration:none;display:block;margin-top:16px;}
+  .email-big{font-family:'Fraunces',serif;font-size:26px;color:var(--leaf-dark);text-decoration:none;display:block;margin-top:16px;}
   footer{border-top:1px solid var(--line);padding:24px 0 40px;text-align:center;color:var(--muted);font-size:13.5px;}
 .wordmark{display:inline-flex;align-items:center;gap:10px;} .wordmark .logo{width:42px;height:42px;border-radius:50%;object-fit:cover;}</style>
 </head>
@@ -67,7 +67,7 @@
       <a href="#how">How it works</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
-      <a class="btn primary small" href="#request">Request delivery now</a>
+       
     </div>
   </div>
 </header>
@@ -75,10 +75,10 @@
 <div class="wrap">
   <section class="hero">
     <h1>Any order, from any business,<br>delivered on demand.</h1>
-    <p class="sub">Groceries, restaurant takeout, department store orders, and more — place a pickup order on any business's website and pay them directly. The moment it's ready, text us — we head out right away and bring it to your door. No scheduling, no pickup windows to plan around. Serving Battle Ground, Mon–Sat 9am–9pm.</p><p class="service-area">Serving Battle Ground and surrounding areas — Ridgefield, La Center, Vancouver, Yacolt, Amboy, Brush Prairie, and Hockinson.</p>
+    <p class="sub">Groceries, restaurant takeout, department store orders, and more — place a pickup order on any business's website and pay them directly. The moment it's ready, email us — we head out right away and bring it to your door. No scheduling, no pickup windows to plan around. Serving Battle Ground, Mon–Sat 9am–9pm.</p><p class="service-area">Serving Battle Ground and surrounding areas — Ridgefield, La Center, Vancouver, Yacolt, Amboy, Brush Prairie, and Hockinson.</p>
     <div class="fee-badge">Flat <strong>$9.99</strong> delivery fee · No hidden charges</div>
     <div class="hero-cta">
-      <a class="btn sms" id="cta-sms-hero" href="#">Request a delivery now</a>
+      <a class="btn email" id="cta-email-hero" href="#">Request a delivery now</a>
       <a class="btn primary" href="#how">How it works</a>
     </div>
   </section>
@@ -95,8 +95,8 @@
     <div class="step">
       <div class="step-num">2</div>
       <div>
-        <h3>Text us when it's ready</h3>
-        <p>As soon as the business says your order is ready, text us the business name, your order or pickup code, and your delivery address. No booking ahead, no windows — just text and we'll send back a secure payment link for the $9.99 delivery fee.</p>
+        <h3>Email us when it's ready</h3>
+        <p>As soon as the business says your order is ready, email us at pittra71@atomicmail.io with the business name, your order or pickup code, and your delivery address. No booking ahead, no windows — FreshHop will email back a secure payment link for the $9.99 delivery fee.</p>
       </div>
     </div>
     <div class="step">
@@ -119,7 +119,7 @@
   <section>
     <div class="faq-item">
       <div class="faq-q">How does FreshHop work? <span>+</span></div>
-      <div class="faq-a">You place a pickup order on any business's own website and pay them. When it's ready, you text us the details. We collect a flat $9.99 delivery fee through a secure payment link, pick up your order right away, and deliver it to you.</div>
+      <div class="faq-a">You place a pickup order on any business's own website and pay them. When it's ready, you email us the details. We collect a flat $9.99 delivery fee through a secure payment link, pick up your order right away, and deliver it to you.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">How do I pay? <span>+</span></div>
@@ -131,15 +131,15 @@
     </div>
     <div class="faq-item">
       <div class="faq-q">How fast is delivery? <span>+</span></div>
-      <div class="faq-a">We're on demand: as soon as your order is ready for pickup and your delivery fee is paid, we head to the business right away — no scheduled windows. Delivery time depends on the drive, and we'll text you an ETA.</div>
+      <div class="faq-a">We're on demand: as soon as your order is ready for pickup and your delivery fee is paid, we head to the business right away — no scheduled windows. Delivery time depends on the drive, and we'll email you an ETA.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">Do I need to schedule ahead? <span>+</span></div>
-      <div class="faq-a">No. There are no bookings or pickup windows with FreshHop. Place your order with the business whenever you like, and text us the moment it's ready — Mon–Sat, 9am–9pm. We're closed Sundays.</div>
+      <div class="faq-a">No. There are no bookings or pickup windows with FreshHop. Place your order with the business whenever you like, and email us the moment it's ready — Mon–Sat, 9am–9pm. We're closed Sundays.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">Which areas do you serve? <span>+</span></div>
-      <div class="faq-a">We're starting local. Text us your delivery address and we'll confirm right away whether we can reach you.</div>
+      <div class="faq-a">We're starting local. Email us your delivery address and we'll confirm right away whether we can reach you.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">What if the business cancels or delays my order? <span>+</span></div>
@@ -149,9 +149,9 @@
 
   <section class="cta-box" id="request">
     <h2>Ready when you are.</h2>
-    <p>Order ready at the business? Text us the business name, pickup code, and delivery address — we'll take it from there, right now.</p>
-    <a class="btn sms" id="cta-sms-bottom" href="#">Request a delivery now</a>
-    <a class="phone-big" id="phone-display" href="#">360-606-4356</a>
+    <p>Order ready at the business? Email us at pittra71@atomicmail.io with the business name, pickup code, and delivery address — we'll take it from there, right now.</p>
+    <a class="btn email" id="cta-email-bottom" href="#">Request a delivery now</a>
+    <a class="email-big" id="email-display" href="#">pittra71@atomicmail.io</a>
   </section>
 </div>
 
@@ -160,16 +160,16 @@
 </footer>
 
 <script>
-  // REPLACE WITH YOUR REAL BUSINESS NUMBER
-  const BUSINESS_PHONE = '360-606-4356';
-  const digits = BUSINESS_PHONE.replace(/\D/g, '');
-  const smsBody = encodeURIComponent("Hi FreshHop! My pickup order is ready — please deliver it now. Business: , Pickup code: , Delivery address: ");
-  const smsLink = `sms:+1${digits}?&body=${smsBody}`;
-  document.getElementById('cta-sms-hero').href = smsLink;
-  document.getElementById('cta-sms-bottom').href = smsLink;
-  const phoneEl = document.getElementById('phone-display');
-  phoneEl.textContent = BUSINESS_PHONE;
-  phoneEl.href = `tel:+1${digits}`;
+  // FreshHop email for delivery requests
+  const BUSINESS_EMAIL = 'pittra71@atomicmail.io';
+  const emailSubject = encodeURIComponent('FreshHop delivery request');
+  const emailBody = encodeURIComponent("Hi FreshHop! My pickup order is ready — please deliver it now. Business: , Pickup code: , Delivery address: ");
+  const emailLink = `mailto:${BUSINESS_EMAIL}?subject=${emailSubject}&body=${emailBody}`;
+  document.getElementById('cta-email-hero').href = emailLink;
+  document.getElementById('cta-email-bottom').href = emailLink;
+  const emailEl = document.getElementById('email-display');
+  emailEl.textContent = BUSINESS_EMAIL;
+  emailEl.href = emailLink;
 
   document.querySelectorAll('.faq-q').forEach(q => {
     q.addEventListener('click', () => q.parentElement.classList.toggle('open'));
